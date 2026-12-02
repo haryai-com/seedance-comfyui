@@ -2,6 +2,8 @@
 
 [English](README.md)
 
+**已由 [comfyui-haryai](https://github.com/haryai-com/comfyui-haryai) 取代**：同样的视频和图片节点，另外加了 DeepSeek 对话节点，统一用 HaryAI 的名字。这个包可以继续用，新安装请用 comfyui-haryai（两个可以同时安装）。
+
 通过 [HaryAI](https://haryai.com/zh/seedance-2-5-comfyui?utm_source=github&utm_medium=readme&utm_campaign=seedance-comfyui) 在 ComfyUI 里调用字节的视频模型 Seedance 2.5，以及图片模型 Seedream 5.5 和 Nano Banana。Seedance 2.5 是 BytePlus 官方价 88 折，Seedream 8 折，Nano Banana 5 折。不用开 BytePlus 或 Google 账号，也不扣 Comfy 的积分，费用从你的 HaryAI 余额扣。ComfyUI 自带的 Seedance 节点按官方价的约 1.4 倍扣 Comfy 积分，同一个模型（Seedance 2.5 Unlocked）在这里便宜 34%。
 
 **Seedance 2.5 (HaryAI)**，在 HaryAI/video 分类下：
