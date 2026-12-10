@@ -49,10 +49,11 @@ RATIOS = ["16:9", "9:16", "1:1", "4:3", "3:4", "21:9"]
 
 IMAGE_MODELS = {
     "Seedream 5.5": "dola-seedream-5-5-261028",
+    "Nano Banana 3": "gemini-nano-banana-3",
     "Nano Banana 2.1": "gemini-nano-banana-2.1",
     "Nano Banana 2": "gemini-3.1-flash-image",
 }
-IMAGE_SIZES = {"Seedream 5.5": ["1K", "1.5K", "2K"], "Nano Banana 2.1": ["1K", "2K", "4K"], "Nano Banana 2": ["1K", "2K", "4K"]}
+IMAGE_SIZES = {"Seedream 5.5": ["1K", "1.5K", "2K"], "Nano Banana 3": ["1K", "2K", "4K"], "Nano Banana 2.1": ["1K", "2K", "4K"], "Nano Banana 2": ["1K", "2K", "4K"]}
 IMAGE_RATIOS = ["1:1", "3:4", "4:3", "9:16", "16:9", "2:3", "3:2", "21:9"]
 # Seedream's pixels per size at 1:1; 1.5K stays under the 2.61 MP price step.
 SEEDREAM_PIXELS = {"1K": 1024 * 1024, "1.5K": 2_330_000, "2K": 2048 * 2048}
@@ -371,7 +372,7 @@ class HaryAIImage:
     RETURN_NAMES = ("images",)
     FUNCTION = "run"
     CATEGORY = "HaryAI/image"
-    DESCRIPTION = "Seedream 5.5, Nano Banana 2.1 and Nano Banana 2 through HaryAI (https://haryai.com). Text to image, reference images and edits."
+    DESCRIPTION = "Seedream 5.5, Nano Banana 3, 2.1 and 2 through HaryAI (https://haryai.com). Text to image, reference images and edits."
 
     def run(self, prompt, model, size, ratio, count, seed, images=None, api_key=""):
         key = (api_key or "").strip()

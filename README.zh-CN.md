@@ -21,7 +21,7 @@
 
 **Seedream / Nano Banana (HaryAI)**，在 HaryAI/image 分类下：
 
-- Seedream 5.5、Nano Banana 2.1、Nano Banana 2
+- Seedream 5.5、Nano Banana 3、Nano Banana 2.1、Nano Banana 2
 - 文生图，也可以放参考图或要修改的图（最多 14 张）
 - 输出标准的 IMAGE
 
@@ -68,7 +68,7 @@ git clone https://github.com/haryai-com/seedance-comfyui
 | 输入 | 作用 |
 |---|---|
 | prompt | 要画什么，或者要把图改成什么样。引用参考图时写 Image 1、Image 2 |
-| model | Seedream 5.5、Nano Banana 2.1、Nano Banana 2 |
+| model | Seedream 5.5、Nano Banana 3、Nano Banana 2.1、Nano Banana 2 |
 | size | Seedream：1K、1.5K、2K。Nano Banana：1K、2K、4K |
 | ratio | 1:1、3:4、4:3、9:16、16:9、2:3、3:2、21:9 |
 | count | 1 到 4 张（Seedream；Nano Banana 每次一张） |
@@ -76,14 +76,14 @@ git clone https://github.com/haryai-com/seedance-comfyui
 
 ## 费用
 
-从 HaryAI 余额扣费。视频按秒：Seedance 2.5 720p 每秒 $0.203，Seedance 2.5 Flash 480p 每秒 $0.059。图片：Seedream 5.5 1K 每张 $0.016，Nano Banana 2.1 1K 每张 $0.0168。失败或审核没过的请求不扣费。全部价格见 [价格页](https://haryai.com/zh/pricing?utm_source=github&utm_medium=readme&utm_campaign=seedance-comfyui)。
+从 HaryAI 余额扣费。视频按秒：Seedance 2.5 720p 每秒 $0.203，Seedance 2.5 Flash 480p 每秒 $0.059。图片：Seedream 5.5 1K 每张 $0.016，Nano Banana 3 1K 每张 $0.0168。失败或审核没过的请求不扣费。全部价格见 [价格页](https://haryai.com/zh/pricing?utm_source=github&utm_medium=readme&utm_campaign=seedance-comfyui)。
 
 ## 相关
 
 - [seedance-2.5-api](https://github.com/haryai-com/seedance-2.5-api)：接口本身、curl 示例和常见问题
 - [seedance-skill](https://github.com/haryai-com/seedance-skill)：Claude Code 和 Codex 用的 Seedance 2.5 skill
 - [n8n-nodes-haryai](https://github.com/haryai-com/n8n-nodes-haryai)：在 n8n 里用（npm 包 `n8n-nodes-haryai`）
-- [nano-banana-api](https://github.com/haryai-com/nano-banana-api)：用 OpenAI 图片接口或 Gemini 原生格式调 Nano Banana 2.1 和 2
+- [nano-banana-api](https://github.com/haryai-com/nano-banana-api)：用 OpenAI 图片接口或 Gemini 原生格式调 Nano Banana 3、2.1 和 2
 - 接口文档：[docs/video.md](https://haryai.com/docs/video.md)、[docs/image.md](https://haryai.com/docs/image.md)
 
-MIT 许可。价格截至 2026-12-09。
+MIT 许可。价格截至 2026-12-10。

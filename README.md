@@ -21,7 +21,7 @@ ComfyUI nodes for ByteDance's Seedance 2.5 video and for Seedream 5.5 and Nano B
 
 **Seedream / Nano Banana (HaryAI)**, under HaryAI/image:
 
-- Seedream 5.5, Nano Banana 2.1 and Nano Banana 2
+- Seedream 5.5, Nano Banana 3, 2.1 and 2
 - text to image, and reference images or an image to edit (up to 14)
 - outputs a standard IMAGE batch
 
@@ -68,7 +68,7 @@ Refer to references in the prompt as image 1, video 1, audio 1. The clip is also
 | Input | What it does |
 |---|---|
 | prompt | What to draw, or what to change in the images. Refer to them as Image 1, Image 2 |
-| model | Seedream 5.5, Nano Banana 2.1, Nano Banana 2 |
+| model | Seedream 5.5, Nano Banana 3, Nano Banana 2.1, Nano Banana 2 |
 | size | Seedream: 1K, 1.5K, 2K. Nano Banana: 1K, 2K, 4K |
 | ratio | 1:1, 3:4, 4:3, 9:16, 16:9, 2:3, 3:2, 21:9 |
 | count | 1 to 4 images (Seedream; Nano Banana makes one) |
@@ -76,14 +76,14 @@ Refer to references in the prompt as image 1, video 1, audio 1. The clip is also
 
 ## Cost
 
-From your HaryAI balance. Video per second: Seedance 2.5 at 720p $0.203, Seedance 2.5 Flash at 480p $0.059. Images: Seedream 5.5 1K $0.016, Nano Banana 2.1 1K $0.0168. A failed or moderated request is not charged. All prices: [pricing](https://haryai.com/en/pricing?utm_source=github&utm_medium=readme&utm_campaign=seedance-comfyui).
+From your HaryAI balance. Video per second: Seedance 2.5 at 720p $0.203, Seedance 2.5 Flash at 480p $0.059. Images: Seedream 5.5 1K $0.016, Nano Banana 3 1K $0.0168. A failed or moderated request is not charged. All prices: [pricing](https://haryai.com/en/pricing?utm_source=github&utm_medium=readme&utm_campaign=seedance-comfyui).
 
 ## Related
 
 - [seedance-2.5-api](https://github.com/haryai-com/seedance-2.5-api): the API, curl examples, Q&A
 - [seedance-skill](https://github.com/haryai-com/seedance-skill): Seedance 2.5 as a Claude Code and Codex skill
 - [n8n-nodes-haryai](https://github.com/haryai-com/n8n-nodes-haryai): the same in n8n (npm `n8n-nodes-haryai`)
-- [nano-banana-api](https://github.com/haryai-com/nano-banana-api): Nano Banana 2.1 and 2 through the OpenAI images API or Gemini's own format
+- [nano-banana-api](https://github.com/haryai-com/nano-banana-api): Nano Banana 3, 2.1 and 2 through the OpenAI images API or Gemini's own format
 - API reference: [docs/video.md](https://haryai.com/docs/video.md), [docs/image.md](https://haryai.com/docs/image.md)
 
-MIT. Prices as of 2026-12-09.
+MIT. Prices as of 2026-12-10.
