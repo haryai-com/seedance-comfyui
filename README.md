@@ -4,7 +4,7 @@
 
 **Superseded by [comfyui-haryai](https://github.com/haryai-com/comfyui-haryai)**: the same video and image nodes plus a DeepSeek chat node, under the HaryAI name. This package keeps working; new installs should use comfyui-haryai (the two can be installed side by side).
 
-ComfyUI nodes for ByteDance's Seedance 2.5 video and for Seedream 5.5 and Nano Banana images, through [HaryAI](https://haryai.com/en/seedance-2-5-comfyui?utm_source=github&utm_medium=readme&utm_campaign=seedance-comfyui). Seedance 2.5 costs 12% less than BytePlus's official price, Seedream 20% less and Nano Banana 50% less. No BytePlus or Google account and no Comfy credits: it bills your HaryAI balance. ComfyUI's built-in Seedance nodes charge about 1.4 times the official price in Comfy credits; the same model (Seedance 2.5 Unlocked) costs 34% less here.
+ComfyUI nodes for ByteDance's Seedance 2.5 video and for Seedream 5.5 and Nano Banana images, through [HaryAI](https://haryai.com/en/seedance-2-5-comfyui?utm_source=github&utm_medium=readme&utm_campaign=seedance-comfyui). Seedance 2.5 costs 12% less than BytePlus's official price, Seedream 20% less and Nano Banana 5% less. No BytePlus or Google account and no Comfy credits: it bills your HaryAI balance. ComfyUI's built-in Seedance nodes charge about 1.4 times the official price in Comfy credits; the same model (Seedance 2.5 Unlocked) costs 34% less here.
 
 **Seedance 2.5 (HaryAI)**, under HaryAI/video:
 
@@ -76,7 +76,7 @@ Refer to references in the prompt as image 1, video 1, audio 1. The clip is also
 
 ## Cost
 
-From your HaryAI balance. Video per second: Seedance 2.5 at 720p $0.203, Seedance 2.5 Flash at 480p $0.059. Images: Seedream 5.5 1K $0.016, Nano Banana 3 1K $0.0168. A failed or moderated request is not charged. All prices: [pricing](https://haryai.com/en/pricing?utm_source=github&utm_medium=readme&utm_campaign=seedance-comfyui).
+From your HaryAI balance. Video per second: Seedance 2.5 at 720p $0.203, Seedance 2.5 Flash at 480p $0.059. Images: Seedream 5.5 1K $0.016, Nano Banana 3 1K $0.0319. A failed or moderated request is not charged. All prices: [pricing](https://haryai.com/en/pricing?utm_source=github&utm_medium=readme&utm_campaign=seedance-comfyui).
 
 ## Related
 
@@ -86,4 +86,4 @@ From your HaryAI balance. Video per second: Seedance 2.5 at 720p $0.203, Seedanc
 - [nano-banana-api](https://github.com/haryai-com/nano-banana-api): Nano Banana 3, 2.1 and 2 through the OpenAI images API or Gemini's own format
 - API reference: [docs/video.md](https://haryai.com/docs/video.md), [docs/image.md](https://haryai.com/docs/image.md)
 
-MIT. Prices as of 2026-12-16.
+MIT. Prices as of 2026-12-18.
