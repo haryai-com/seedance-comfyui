@@ -363,7 +363,7 @@ class HaryAIImage:
                                  "tooltip": "Change it to make new images from the same inputs. Not sent to the model."}),
             },
             "optional": {
-                "images": ("IMAGE", {"tooltip": "Reference images or the image to edit (a batch, up to 14). Each is billed for Seedream."}),
+                "images": ("IMAGE", {"tooltip": "Reference images or the image to edit (a batch, up to 14, Seedream 10). Each is billed for Seedream."}),
                 "api_key": ("STRING", {"default": "", "tooltip": "Your HaryAI key. It is saved in the workflow file: clear it before you share one."}),
             },
         }
@@ -382,8 +382,8 @@ class HaryAIImage:
             raise ValueError("The prompt is empty.")
         if size not in IMAGE_SIZES[model]:
             raise ValueError(f"{model} has {', '.join(IMAGE_SIZES[model])} only.")
-        if images is not None and images.shape[0] > 14:
-            raise ValueError("At most 14 images.")
+        if images is not None and images.shape[0] > (10 if model == "Seedream 5.5" else 14):
+            raise ValueError(f"{model} takes at most {10 if model == 'Seedream 5.5' else 14} images.")
         model_id = IMAGE_MODELS[model]
 
         if model == "Seedream 5.5":

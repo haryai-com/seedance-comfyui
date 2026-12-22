@@ -22,7 +22,7 @@ ComfyUI nodes for ByteDance's Seedance 2.5 video and for Seedream 5.5 and Nano B
 **Seedream / Nano Banana (HaryAI)**, under HaryAI/image:
 
 - Seedream 5.5, Nano Banana 3, 2.1 and 2
-- text to image, and reference images or an image to edit (up to 14)
+- text to image, and reference images or an image to edit (up to 14, Seedream 10)
 - outputs a standard IMAGE batch
 
 ## Install
@@ -72,7 +72,7 @@ Refer to references in the prompt as image 1, video 1, audio 1. The clip is also
 | size | Seedream: 1K, 1.5K, 2K. Nano Banana: 1K, 2K, 4K |
 | ratio | 1:1, 3:4, 4:3, 9:16, 16:9, 2:3, 3:2, 21:9 |
 | count | 1 to 4 images (Seedream; Nano Banana makes one) |
-| images | Reference images or the image to edit, a batch of up to 14 |
+| images | Reference images or the image to edit, a batch of up to 14 (Seedream 10) |
 
 ## Cost
 
@@ -86,4 +86,4 @@ From your HaryAI balance. Video per second: Seedance 2.5 at 720p $0.203, Seedanc
 - [nano-banana-api](https://github.com/haryai-com/nano-banana-api): Nano Banana 3, 2.1 and 2 through the OpenAI images API or Gemini's own format
 - API reference: [docs/video.md](https://haryai.com/docs/video.md), [docs/image.md](https://haryai.com/docs/image.md)
 
-MIT. Prices as of 2026-12-18.
+MIT. Prices as of 2026-12-22.
